@@ -91,5 +91,6 @@ h2 + p {
 legend ~ label {
     font-weight: 600;
 }
+p { color: red; }
 
 
