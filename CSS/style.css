@@ -62,7 +62,7 @@ mark {
 .btn {
     background-color: #1f5fa8;
     color: white;
-    font-family: inherit;      /* buttons do not inherit fonts by default */
+    font-family: inherit;
     font-size: 1rem;
     border: none;
     cursor: pointer;
