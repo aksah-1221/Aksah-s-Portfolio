@@ -170,4 +170,7 @@ ol li:first-child {
 tbody tr:nth-child(even) {
     background-color: #eef2f7;
 }
+.card:hover {
+    background-color: #e8eef6;
+}
 
