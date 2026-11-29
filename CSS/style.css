@@ -182,12 +182,15 @@ a[href$=".html"]::after {
 }
 /* ---------- Layout ---------- */
 main {
-    max-width: 700px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
 }
 
 header {
+    background-image: url("../images/pattern.jpg"),
+                    linear-gradient(135deg, #1f5fa8, #0b2d55);
+    color: white;
     text-align: center;
     padding: 2rem 1rem;
 }
