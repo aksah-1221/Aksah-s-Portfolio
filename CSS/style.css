@@ -129,6 +129,14 @@ a[href^="tel"]::before {
 a[download]::before {
     content: "⬇ ";
 }
+h2::before {
+    content: "// ";
+    color: hsl(37, 91%, 55%); /* accent orange */
+}
+
+h2 + p::first-line {
+    font-weight: 600;
+}
 
 
 
