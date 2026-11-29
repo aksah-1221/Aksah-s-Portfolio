@@ -161,4 +161,13 @@ a:active {
 .btn-secondary:hover {
     background-color: #445566;
 }
+/* first step of every ordered list */
+ol li:first-child {
+    font-weight: 600;
+}
+
+/* striped table rows */
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
 
