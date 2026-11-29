@@ -112,6 +112,23 @@ abbr[title] {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
+/* ---------- Link icons ---------- */
+
+a[href^="https"]::after {
+    content: " ↗"; /* leaves this site */
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
 
 
 
