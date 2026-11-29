@@ -137,6 +137,22 @@ h2::before {
 h2 + p::first-line {
     font-weight: 600;
 }
+/* ---------- Link states ---------- */
+a:link {
+    color: #1f5fa8;
+} /* not visited yet */
 
+a:visited {
+    color: #6a3fa0;
+} /* already visited */
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+} /* while the mouse button is down */
 
 
