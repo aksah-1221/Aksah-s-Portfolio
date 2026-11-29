@@ -78,7 +78,12 @@ mark {
     background-color: white;
 }
 #contact {
-    background-color: #e8eef6;
+background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
+0.88)),
+url(&quot;../images/contact-bg.jpg&quot;);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
 }
 nav a {
     font-weight: 600;
