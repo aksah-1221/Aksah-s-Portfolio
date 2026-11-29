@@ -154,5 +154,11 @@ a:hover {
 a:active {
     color: #b03a2e;
 } /* while the mouse button is down */
-
+/* ---------- Button hover ---------- */
+.btn:hover {
+    background-color: #174a84;
+}
+.btn-secondary:hover {
+    background-color: #445566;
+}
 
