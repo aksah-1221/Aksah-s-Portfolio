@@ -173,4 +173,7 @@ tbody tr:nth-child(even) {
 .card:hover {
     background-color: #e8eef6;
 }
+a[href$=".html"]::after {
+    content: " →";
+}
 
