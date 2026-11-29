@@ -182,7 +182,7 @@ a[href$=".html"]::after {
 }
 /* ---------- Layout ---------- */
 main {
-    max-width: 900px;
+    max-width: 700px;
     margin: 0 auto;
     padding: 0 1rem;
 }
@@ -286,4 +286,8 @@ caption {
 }
 ul ul {
     list-style-type: square; /* like type="square" */
+}
+/* ---------- Card accent border ---------- */
+.card {
+    border-left: 4px solid hsl(37, 91%, 55%);
 }
