@@ -197,4 +197,14 @@ footer {
     padding: 1.5rem 1rem;
     margin-top: 3rem;
 }
+/* ---------- Centre logo and photo ---------- */
+#logo,
+header img {
+    display: block;
+    margin: 0 auto 1rem;
+}
 
+header img {
+    border: 4px solid white;
+    border-radius: 50%;
+}
