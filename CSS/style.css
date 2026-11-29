@@ -220,8 +220,6 @@ label[for^="lvl"] {
     display: inline-block;
     width: 7rem;
 }
-/* ---------- Spacing, borders, and forms ---------- */
-
 section,
 aside {
     margin: 2rem 0;
@@ -241,13 +239,13 @@ aside {
 .card img,
 video {
     display: block;
-    max-width: 100%; /* never wider than the card */
-    height: auto;    /* keep the proportions */
+    max-width: 100%;   /* never wider than the card */
+    height: auto;      /* keep the proportions */
 }
 
 iframe {
     display: block;
-    max-width: 100%; /* no height: auto here, iframes have no natural height */
+    max-width: 100%;   /* no height: auto here, iframes have no natural height */
 }
 
 .btn {
@@ -268,4 +266,24 @@ input[type="date"],
 select,
 textarea {
     padding: 0.4rem;
+}
+/* ---------- Tables ---------- */
+table {
+    border-collapse: collapse; /* one line between cells, like cellspacing="0" */
+    margin: 1rem 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #c5d0de; /* like border="1" */
+    padding: 0.5rem 0.75rem; /* like cellpadding */
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+ul ul {
+    list-style-type: square; /* like type="square" */
 }
