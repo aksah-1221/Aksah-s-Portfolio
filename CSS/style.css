@@ -638,4 +638,11 @@ nav a {
 .hero-text { 
  animation: fadeUp 0.8s ease-out 0.2s both; 
 } 
+@keyframes spin { 
+ from { transform: rotate(0deg); } 
+ to { transform: rotate(360deg); } 
+}
+#logo { 
+ animation: spin 1s ease-out; 
+} 
 
