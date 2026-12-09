@@ -242,6 +242,7 @@ aside {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
     border: 1px solid #d5dde8;
+    overflow: auto; /* the card grows to wrap around its floated image */
 }
 
 .card img,
@@ -335,6 +336,8 @@ background-color: rgba(11, 45, 85, 0.6); /* blue-tinted dimming */
 }
 .card img {
 opacity: 0.85;
+ float: right;
+    margin: 0 0 1rem 1.5rem;
 }
 .card:hover img {
 opacity: 1;
@@ -347,4 +350,8 @@ opacity: 1;
  float: left; 
  width: 45%; 
  margin: 0 1.5rem 1rem 0; /* space on the right and below, where the text is */ } 
-
+/* ---------- Clear floated images ---------- */
+.card h3,
+.card details {
+    clear: both; /* start below the floated image */
+}
