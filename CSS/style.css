@@ -375,6 +375,7 @@ body > nav {
     background-color: #0b2d55;
     text-align: center;
     padding: 0.5rem;
+    z-index: 100;
 }
 /* ---------- Lab 22: Back to Top button ---------- */
 
@@ -386,6 +387,7 @@ a.back-to-top {
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
+       z-index: 100;
 }
 /* ---------- Lab 22: New project badge ---------- */
 
