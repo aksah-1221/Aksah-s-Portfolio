@@ -331,6 +331,14 @@ background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
 footer {
 background-color: #22313f;
 color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
 }
 dialog::backdrop {
 background-color: rgba(11, 45, 85, 0.6); /* blue-tinted dimming */
@@ -376,6 +384,9 @@ body > nav {
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
 }
 /* ---------- Lab 22: Back to Top button ---------- */
 
@@ -443,4 +454,7 @@ header img {
 
 .hero-text h1 {
     margin: 0 0 0.5rem;
+}
+footer p {
+    margin: 0.25rem 0;
 }
