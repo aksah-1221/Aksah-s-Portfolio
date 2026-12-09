@@ -355,3 +355,14 @@ opacity: 1;
 .card details {
     clear: both; /* start below the floated image */
 }
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+}
+/* ---------- Audio player experiment ---------- */
+audio {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+}
