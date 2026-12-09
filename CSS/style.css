@@ -1,20 +1,19 @@
 
 /* ---------- Lab 25: CSS Variables ---------- */
+/* ---------- Variables ---------- */
 
 :root {
     --primary: #1f5fa8;
-    --dark: #22313f;
-    --light: #f4f6f9;
-    --white: #ffffff;
-    --secondary: #5a6b7d;
+    --primary-dark: #0b2d55;
     --accent: hsl(37, 91%, 55%);
-    --border: #d5dde8;
     --text: #22313f;
---muted: #5a6b7d;
---surface: #ffffff;
---overlay: rgba(255, 255, 255, 0.88);
---glow: #fff3dc;
---space: 1rem;
+    --muted: #5a6b7d;
+    --bg: #f4f6f9;
+    --surface: white;
+    --border: #d5dde8;
+    --overlay: rgba(255, 255, 255, 0.88);
+    --glow: #fff3dc;
+    --space: 1rem;
 }
 * {
     box-sizing: border-box; 
@@ -25,7 +24,7 @@ html {
 
 body {
       margin: 0;
-    background-color: #f4f6f9;
+   background-color: var(--bg);
     font-family: 'Montserrat', sans-serif;
     color: var(--text);
     font-size: 1rem;
