@@ -401,3 +401,21 @@ a.back-to-top {
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
 }
+/* ---------- Lab 22: Center Thank You box ---------- */
+
+.thanks-page {
+    position: relative;
+    min-height: 60vh; /* 60% of the window height */
+}
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
