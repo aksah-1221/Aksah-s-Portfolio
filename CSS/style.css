@@ -375,3 +375,14 @@ body > nav {
     text-align: center;
     padding: 0.5rem;
 }
+/* ---------- Lab 22: Back to Top button ---------- */
+
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
