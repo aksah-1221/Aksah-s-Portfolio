@@ -653,4 +653,10 @@ nav a {
 .badge { 
  animation: pulse 1.5s ease-in-out infinite; 
 } 
+@media (prefers-reduced-motion: reduce) { 
+ * { 
+ animation: none !important; 
+ transition: none !important; 
+ } 
+} 
 
