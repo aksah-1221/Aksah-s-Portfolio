@@ -1,4 +1,15 @@
 
+/* ---------- Lab 25: CSS Variables ---------- */
+
+:root {
+    --primary: #1f5fa8;
+    --dark: #22313f;
+    --light: #f4f6f9;
+    --white: #ffffff;
+    --secondary: #5a6b7d;
+    --accent: hsl(37, 91%, 55%);
+    --border: #d5dde8;
+}
 * {
     box-sizing: border-box; 
 }
@@ -10,7 +21,7 @@ body {
       margin: 0;
     background-color: #f4f6f9;
     font-family: 'Montserrat', sans-serif;
-    color: #22313f;
+     color: var(--dark);
     font-size: 1rem;
     line-height: 1.6;
 }
@@ -26,7 +37,7 @@ h1 {
 }
 h2 {
     font-size: 1.8rem;
-    color: rgb(31, 95, 168);
+   color: var(--primary);
     text-transform: uppercase;
     letter-spacing: 2px;
     font-weight: 600;
@@ -65,7 +76,7 @@ mark {
 }
 .btn {
     background-color: #1f5fa8;
-    color: white;
+     color: var(--white);
     font-family: inherit;
     font-size: 1rem;
     border: none;
@@ -407,7 +418,7 @@ a.back-to-top {
     top: 0.75rem;
     right: 0.75rem;
     background-color: hsl(37, 91%, 55%);
-    color: #22313f;
+    color: var(--badge-text, white);
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
